@@ -1,0 +1,6 @@
+{
+  "name": "KAIRO — Futuristic Creative Portfolio",
+  "description": "A futuristic, editorial-style personal portfolio website for digital designer & creative developer KAIRO, featuring bold crimson aesthetics, experimental typography, GSAP animations, and interactive showcases.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

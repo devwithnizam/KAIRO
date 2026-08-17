@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local debug artifacts
+.playwright-mcp/
+cta-premium-final.png
+hero-check.png
+dev-server.log
